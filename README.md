@@ -20,7 +20,7 @@
 - 🎓 Data Science / ML practitioner building an end-to-end portfolio — from EDA to deployed apps
 - 🤖 Focused on **computer vision, classification, regression, and NLP**, with hands-on work in object detection and full ML deployment pipelines (data leakage fixes, artifact saving, Gradio demos on Hugging Face Spaces)
 - 🔌 Also exploring **IoT & embedded systems** through circuit simulation (ESP32, sensors, MQTT)
-- 🌱 Currently sharpening skills in object detection models (RF-DETR), hyperparameter tuning, and model ensembling (LightGBM/XGBoost)
+- 🌱 Currently sharpening skills in object detection models, hyperparameter tuning, and model ensembling (LightGBM/XGBoost)
 - 💬 Ask me about OpenCV, RF-DETR, scikit-learn, XGBoost, Gradio deployment, or feature engineering on Turkish text
 - 👩🏻‍💻 Junior AI Engineer at MonitEye - The Image Processing Company
 
